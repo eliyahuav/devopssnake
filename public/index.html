@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake – Node.js + Canvas</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Snake</h1>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>High: <span id="high">0</span></div>
+        <div>Speed: <span id="speed">1x</span></div>
+      </div>
+      <canvas id="board" width="480" height="480" aria-label="Snake game" role="img"></canvas>
+      <div class="controls">
+        <button id="btn-start">Start</button>
+        <button id="btn-pause">Pause</button>
+        <button id="btn-restart">Restart</button>
+      </div>
+      <p class="hint">Use arrow keys or WASD. Mobile: swipe or use on-screen arrows.</p>
+      <div class="touch">
+        <button data-dir="up">▲</button>
+        <div>
+          <button data-dir="left">◀</button>
+          <button data-dir="down">▼</button>
+          <button data-dir="right">▶</button>
+        </div>
+      </div>
+    </div>
+    <script src="/snake.js" defer></script>
+  </body>
+  </html>

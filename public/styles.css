@@ -1,0 +1,52 @@
+:root {
+  --bg: #0e0f12;
+  --panel: #171921;
+  --text: #e6e7ea;
+  --accent: #00d792;
+  --accent-2: #64b5f6;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 800px at 70% -20%, #1f2333 0%, var(--bg) 60%);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+}
+.wrap { width: min(92vw, 560px); text-align: center; }
+h1 { font-weight: 700; letter-spacing: 0.5px; }
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  background: var(--panel);
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 8px 0 12px;
+}
+#board {
+  width: 100%;
+  border: 2px solid #2b2f43;
+  background: #0b0c10;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.controls { margin: 12px 0; display: flex; gap: 8px; justify-content: center; }
+button {
+  background: var(--panel);
+  border: 1px solid #2b2f43;
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+.hint { color: #9aa3b2; font-size: 0.9rem; }
+.touch { display: grid; gap: 6px; margin-top: 10px; }
+.touch > div { display: grid; grid-template-columns: repeat(3, 56px); justify-content: center; gap: 6px; }
+.touch button { width: 56px; height: 40px; }
+@media (min-width: 640px) { .touch { display: none; } }
